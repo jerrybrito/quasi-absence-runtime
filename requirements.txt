@@ -1,0 +1,2 @@
+# Requires: obsolete-liminal
+# (Not available on PyPI)
